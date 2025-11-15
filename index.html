@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+
+    <!-- Importação das fontes do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Zetta:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&display=swap"
+        rel="stylesheet">
+
+    <!-- Link do seu arquivo CSS -->
+    <link rel="stylesheet" href="/montagem-css/montagem.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <form action="">
+            <h2>CALCULADORA</h2>
+
+            <!-- Campo Valor 1 -->
+            <div class="valor1">
+                <label for="valor1"></label>
+                <input id="valor1" type="number" name="valor1" minlength="1" maxlength="20" placeholder="Ex: 1243"
+                    required>
+            </div>
+
+            <!-- Campo Valor 2 -->
+            <div class="valor2">
+                <label for="valor2"></label>
+                <input id="valor2" type="number" name="valor2" minlength="1" maxlength="20" placeholder="Ex:  4241"
+                    required>
+            </div>
+
+            <!-- Select de operações -->
+            <select name="" id="selectOperacao">
+                <option value="+">SOMA</option>
+                <option value="*">Multiplicar</option>
+                <option value="-">Subtrair</option>
+                <option value="/">Divisão</option>
+            </select>
+
+            <!-- Botão de calcular -->
+            <input type="submit" name="btnSoma" id="btnSoma" value="Somar">
+
+            <!-- Área que mostrará o resultado -->
+            <div style="width:50%;height:20vh;text-align:center ;background:white" class="div-resultadoSoma">
+                <p id="resultadoSoma"></p>
+            </div>
+
+            <!-- Rodapé com informações -->
+            <div style="display:flex; flex-direction:column; align-items:center;
+position: absolute; bottom:3rem" class="info">
+
+                <span>Desenvolvedor AndreDEBugg &copy; 2025</span>
+
+                <!-- Link GitHub -->
+                <a style="text-decoration-color: rgb(255, 223, 223);
+display: flex;gap:5px; justify-content:center; margin-block:1rem;" href="https://github.com/andreDeBugg"
+                    target="_blank">
+
+                    <img src="/img/logos/logotipo-do-github.png" style="height: 21px; width:20px;" alt="Logo GitHub">
+                    <span style="color:rgb(234, 234, 234)"> Meu GitHub </span>
+                </a>
+
+                <!-- Link Instagram -->
+                <a style="
+text-decoration-color: rgb(255, 223, 223);
+display: flex;
+ justify-content:center;
+gap:5px;" href="https://www.instagram.com/pauloborg2022?igsh=em5rZmpmdnYyejlz" target="_blank">
+
+                    <img src="/img/logos/instagram.png" style="height: 21px; width:20px; margin-left:1rem;"
+                        alt="Logo Instagram">
+                    <span style="color:rgb(234, 234, 234); "> Meu Instagram
+                </a>
+
+            </div>
+        </form>
+    </div>
+
+    <!-- Link JavaScript -->
+    <script src="js/calculadora.js"></script>
+
+</body>
+
+</html>

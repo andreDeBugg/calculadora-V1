@@ -1,0 +1,90 @@
+/* Remove margens e paddings padrão e define fonte padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+/* Estilização do body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: linear-gradient(to bottom right, white, #a9a1a1);
+    font-size: 16px;
+}
+
+/* Centraliza e limita o tamanho do container */
+.container {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    margin: auto;
+    height: 100vh;
+}
+
+/* Título */
+h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #ded7d7;
+}
+
+/* Estilização do formulário */
+form {
+    position: relative;
+    border: 1px solid #cde8ff;
+    display: flex;
+    background-image: linear-gradient(to right, #6a11cb, #2575fc);
+    border-radius: 20px;
+    width: 90%;
+    height: 90vh;
+    flex-direction: column;
+    margin: auto;
+    box-shadow: 0px 5px 15px rgba(255, 255, 255, 0.15);
+    align-items: center;
+}
+
+/* Inputs gerais */
+form input {
+    margin-bottom: 1rem;
+    padding: 2px;
+    border-radius: 5px;
+}
+
+/* Resultado */
+#resultadoSoma {
+    color: #e5e5e5;
+    text-decoration: underline;
+}
+
+/* Placeholder dos inputs */
+input::placeholder {
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Estilização da área do resultado */
+.div-resultadoSoma {
+    margin-bottom: 10px;
+    border-radius: 10px;
+    padding: 5px 5px;
+}
+
+/* Botão de enviar */
+input[type="submit"] {
+    width: 6rem;
+    height: 30px;
+    border-radius: 10px;
+    background-color: #4caf50;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-block: 1rem;
+}
+
+/* Select da operação */
+select {
+    margin-bottom: 1px;
+    padding: 2px;
+    border-radius: 5px;
+}
